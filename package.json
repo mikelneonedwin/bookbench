@@ -4,14 +4,16 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "bench": "bun run bench/runner.ts",
-    "build": "bun run bench && tsc && vite build",
+    "build": "node init && bun run bench && tsc && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
     "@types/node": "^26.4.0",
     "@types/qrcode": "^1.5.6",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "pdf-lib": "^1.17.1",
     "qrcode": "^1.5.4",
     "typescript": "~6.0.2",
